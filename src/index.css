@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --primary-pink: #fdf2f8; /* Soft pink background */
+  --accent-gold: #d4af37; /* Gold accent */
+  --text-dark: #333333;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--primary-pink);
+  color: var(--text-dark);
+}
